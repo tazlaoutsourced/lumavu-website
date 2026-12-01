@@ -3,7 +3,7 @@
 from guides import COMPARE_PAGES, COMPARE_LINKS, GUIDE_DATES, SITE_UPDATED  # noqa: E402,F401
 
 UPDATED = "19 November 2026"
-PRIVACY_UPDATED = "19 November 2026"
+PRIVACY_UPDATED = "1 December 2026"
 CONTACT = "hello@thinkersandbuilders.co.uk"
 
 PRIVACY = f"""
@@ -48,13 +48,13 @@ PRIVACY = f"""
 <p>On Android, if you've allowed your device to share usage and diagnostics, Google may give us crash reports and performance figures that don't identify you. Lumavu adds nothing of its own.</p>
 
 <h2 id="site">This website</h2>
-<h3>The waitlist</h3>
-<p>The waitlist is closed, so the site no longer asks for an email address. If you joined it while it was open, we store your email address and the date you joined. We use it for one thing: to email you when Lumavu is available on the App Store. We don't share it with anyone or use it for marketing. Once we've sent that email, we delete the list. We rely on your consent to keep it. You can withdraw it at any time: email us and we'll take you off.</p>
+<h3>The old waitlist</h3>
+<p>The site no longer asks for an email address, and we don't email anyone from it. If you joined the old waitlist while it was open, we still hold your email address and the date you joined, and nothing else. We don't use it, share it or send anything to it. We rely on your consent to keep it. You can withdraw it at any time: email us and we'll delete it.</p>
 <h3>Hosting</h3>
-<p>The site is hosted by Cloudflare, which processes technical information such as your IP address to deliver the pages and protect them from abuse. The waitlist sign-ups are stored with Cloudflare too. The site sets no cookies, runs no analytics and loads no third-party trackers. Its fonts are served from the site itself.</p>
+<p>The site is hosted by Cloudflare, which processes technical information such as your IP address to deliver the pages and protect them from abuse. Any old waitlist entries are stored with Cloudflare too. The site sets no cookies, runs no analytics and loads no third-party trackers. Its fonts are served from the site itself.</p>
 
 <h2 id="rights">Your rights</h2>
-<p>Under UK data protection law you can ask us for a copy of the personal data we hold about you, ask us to correct it, or ask us to delete it. For the waitlist that's your email address and nothing more. If you email us, we keep your message and address only as long as we need them to help you. Email <a href="mailto:{CONTACT}">{CONTACT}</a> and we'll reply within a month. If you're unhappy with how we've handled your data, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.</p>
+<p>Under UK data protection law you can ask us for a copy of the personal data we hold about you, ask us to correct it, or ask us to delete it. For the old waitlist that's your email address and nothing more. If you email us, we keep your message and address only as long as we need them to help you. Email <a href="mailto:{CONTACT}">{CONTACT}</a> and we'll reply within a month. If you're unhappy with how we've handled your data, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.</p>
 
 <h2 id="children">Children</h2>
 <p>Lumavu doesn't collect personal data from anyone, including children. Parents can lock categories behind a PIN in the app's settings.</p>

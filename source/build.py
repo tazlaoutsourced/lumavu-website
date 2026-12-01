@@ -392,7 +392,7 @@ def main():
                                     "# Pages already sends /page.html to /page with a 308.\n")
     (PUB / "404.html").write_text(build_404(SELF_FONTS))
     (PUB / "robots.txt").write_text("User-agent: *\nAllow: /\n\nSitemap: https://lumavu.app/sitemap.xml\n")
-    slugs = [("", SITE_UPDATED), ("support", SITE_UPDATED), ("privacy", "2026-11-09"), ("terms", "2026-11-09")]
+    slugs = [("", SITE_UPDATED), ("support", SITE_UPDATED), ("privacy", "2026-12-01"), ("terms", "2026-11-09")]
     slugs += [(f[:-5], GUIDE_DATES.get(f, SITE_UPDATED)) for f, _n in COMPARE_LINKS]
     urls = "".join(f"  <url><loc>https://lumavu.app/{p}</loc><lastmod>{d}</lastmod></url>\n" for p, d in slugs)
     (PUB / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')

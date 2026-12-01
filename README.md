@@ -21,7 +21,7 @@ The pages give `https://lumavu.app` as their address (the canonical links, the l
 
 ## Reading the waitlist (closed 9 Nov 2026)
 
-The sign-up form and its function were removed on 9 Nov 2026; the WAITLIST namespace keeps the people who joined before that. `npx wrangler kv key list --namespace-id <the id> --remote` lists everyone. Each value holds the address and the date they joined. It's also visible in the dashboard under Storage & Databases, then KV, then WAITLIST. The privacy policy promises the list is used once, on launch day, and deleted afterwards.
+The sign-up form and its function were removed on 9 Nov 2026; the WAITLIST namespace keeps the people who joined before that. `npx wrangler kv key list --namespace-id <the id> --remote` lists everyone. Each value holds the address and the date they joined. It's also visible in the dashboard under Storage & Databases, then KV, then WAITLIST. No launch email is planned; the privacy policy says the entries aren't used and are deleted on request. Delete the namespace once the data isn't needed.
 
 ## Before launch
 
