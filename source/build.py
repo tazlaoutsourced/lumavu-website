@@ -337,15 +337,16 @@ if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writ
 APP_LD = {
     "@context": "https://schema.org", "@type": "MobileApplication", "name": "Lumavu",
     "alternateName": "Lumavu: IPTV Player", "applicationCategory": "MultimediaApplication",
-    "operatingSystem": "iOS 18, iPadOS 18, tvOS 18", "url": "https://lumavu.app/",
-    "downloadUrl": "https://apps.apple.com/app/lumavu-iptv-player/id6829302513",
-    "installUrl": "https://apps.apple.com/app/lumavu-iptv-player/id6829302513",
+    "operatingSystem": "iOS 18, iPadOS 18, tvOS 18, Android", "url": "https://lumavu.app/",
+    "downloadUrl": ["https://apps.apple.com/app/lumavu-iptv-player/id6829302513", "https://play.google.com/store/apps/details?id=uk.co.thinkersandbuilders.lumavu"],
+    "installUrl": ["https://apps.apple.com/app/lumavu-iptv-player/id6829302513", "https://play.google.com/store/apps/details?id=uk.co.thinkersandbuilders.lumavu"],
+    "sameAs": ["https://apps.apple.com/app/lumavu-iptv-player/id6829302513", "https://play.google.com/store/apps/details?id=uk.co.thinkersandbuilders.lumavu"],
     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"},
     "featureList": ["M3U and M3U8 playlists", "Xtream Codes logins, including Xtream accounts behind an M3U link",
                     "Jellyfin and Emby films and series", "4K, HD and SD copies merged into one entry",
                     "Live subtitles with on-device translation", "Layouts made for iPhone Duo: book, tabletop, open and closed",
                     "Offline downloads with Lumavu Pro"],
-    "description": "An IPTV player for iPhone, iPhone Duo, iPad and Apple TV. It plays the M3U playlists, Xtream Codes logins and Jellyfin or Emby servers you already have. No account, no ads.",
+    "description": "An IPTV player for iPhone, iPhone Duo, iPad, Apple TV and Android (phones, tablets and Android TV). It plays the M3U playlists, Xtream Codes logins and Jellyfin or Emby servers you already have. No account, no ads.",
     "publisher": {"@type": "Organization", "name": "Thinkers & Builders", "url": "https://thinkersandbuilders.co.uk"},
 }
 

@@ -103,11 +103,11 @@ TERMS = f"""
 """
 
 SUPPORT = f"""
-<p class="updated">For Lumavu on iPhone, iPhone Duo, iPad, Mac and Apple TV.</p>
+<p class="updated">For Lumavu on iPhone, iPhone Duo, iPad, Apple TV and Android (phones, tablets and Android TV).</p>
 
 <h2 id="start">Getting started</h2>
 <ol class="steps">
-  <li><span><strong>Get Lumavu.</strong> It's free on the <a href="https://apps.apple.com/app/lumavu-iptv-player/id6829302513" target="_blank" rel="noopener">App Store</a> for iPhone, iPhone Duo, iPad and Apple TV. The Mac version comes next.</span></li>
+  <li><span><strong>Get Lumavu.</strong> It's free on the <a href="https://apps.apple.com/app/lumavu-iptv-player/id6829302513" target="_blank" rel="noopener">App Store</a> for iPhone, iPhone Duo, iPad and Apple TV, and on <a href="https://play.google.com/store/apps/details?id=uk.co.thinkersandbuilders.lumavu" target="_blank" rel="noopener">Google Play</a> for Android (phones, tablets and Android TV). The Mac version comes next.</span></li>
   <li><span><strong>Add a playlist.</strong> Open Lumavu and choose Add playlist. Pick Xtream Codes, M3U (a link or a file), Jellyfin or Emby, and fill in the details you were given.</span></li>
   <li><span><strong>Give it a name, a colour and an icon.</strong> They show in the sidebar, which helps once you have more than one.</span></li>
   <li><span><strong>Add a guide if you need one.</strong> Xtream accounts usually bring their own. For M3U playlists, add the XMLTV link you were given, in the playlist's settings.</span></li>

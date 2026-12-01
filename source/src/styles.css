@@ -937,3 +937,8 @@ main { overflow-x: clip; }
   .platforms li:nth-child(n+3) { border-top: 1px solid var(--line); }
   .platforms li:last-child { grid-column: 1 / -1; }
 }
+
+/* Google Play beside App Store */
+.top .top-cta.top-play { margin-left: -16px; }
+@media (max-width: 640px) { .top .top-cta.top-play { display: none; } }
+.final .store-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }

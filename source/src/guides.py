@@ -6,10 +6,10 @@
 # "providers", nothing free to watch). Always list iPhone Duo with the other devices. Download links go to STORE.
 
 import compare
-from compare import STORE, CTA, TRY, TIVIMATE, SMARTERS
+from compare import STORE, PLAY, CTA, TRY, TRY_APPLE, TIVIMATE, SMARTERS
 
 CHECKED = "27 November 2026"
-SITE_UPDATED = "2026-11-27"
+SITE_UPDATED = "2026-12-01"
 
 PILLAR = "best-iptv-player-iphone-ipad-apple-tv.html"
 DUO = "best-iptv-player-iphone-duo.html"
@@ -55,7 +55,7 @@ ALSO = f"""
 """
 
 PLAYER_ONLY = "Lumavu is a player only: it does not include, sell or recommend anything to watch."
-TM_APPLE = "Apple, iPhone, iPhone Duo, iPad, Apple TV, AirPlay and App Store are trademarks of Apple Inc."
+TM_APPLE = "Apple, iPhone, iPhone Duo, iPad, Apple TV, AirPlay and App Store are trademarks of Apple Inc. Android, Android TV and Google Play are trademarks of Google LLC."
 
 # The two older comparison pages get the full, clean-address guide list
 TIVIMATE = TIVIMATE.replace(compare.ALSO, ALSO)
@@ -301,7 +301,7 @@ M3U_HTML = f"""
 
 <h2 id="steps">How to open an M3U link on iPhone or iPad</h2>
 <ol class="steps">
-  <li><span><strong>Get a player.</strong> {TRY}. It's free for iPhone, iPhone Duo, iPad and Apple TV, with no account.</span></li>
+  <li><span><strong>Get a player.</strong> {TRY}. It's free for iPhone, iPhone Duo, iPad, Apple TV and Android (phones, tablets and Android TV), with no account.</span></li>
   <li><span><strong>Add playlist, then M3U.</strong> Paste the link, or choose a file from the Files app.</span></li>
   <li><span><strong>Name it.</strong> Give it a name, a colour and an icon, so it's easy to spot in the sidebar.</span></li>
   <li><span><strong>Add the guide.</strong> If you have an XMLTV link, add it in the playlist's settings. Xtream accounts usually bring their own guide.</span></li>
@@ -348,7 +348,7 @@ XTREAM_HTML = f"""
 
 <h2 id="steps">How to add Xtream Codes on Apple TV</h2>
 <ol class="steps">
-  <li><span><strong>Install Lumavu on Apple TV.</strong> It's free on the App Store and needs tvOS 18 or later. {TRY}.</span></li>
+  <li><span><strong>Install Lumavu on Apple TV.</strong> It's free on the App Store and needs tvOS 18 or later. {TRY_APPLE}.</span></li>
   <li><span><strong>Add playlist, then Xtream Codes.</strong> Enter the server address, username and password. When Apple TV shows its keyboard, a nearby iPhone can offer to type for you.</span></li>
   <li><span><strong>Give it a name and colour.</strong> It shows in the sidebar.</span></li>
   <li><span><strong>Or skip typing.</strong> With Lumavu Pro, add the login on your iPhone, iPhone Duo or iPad and iCloud sync brings it to Apple TV, with your favourites and where you left off. Passwords are kept in the Keychain.</span></li>
@@ -427,7 +427,7 @@ JELLY_HTML = f"""
 
 <h2 id="setup">Adding a Jellyfin or Emby server to Lumavu</h2>
 <ol class="steps">
-  <li><span><strong>Install Lumavu</strong> on Apple TV, iPhone, iPhone Duo or iPad. {TRY}.</span></li>
+  <li><span><strong>Install Lumavu</strong> on Apple TV, iPhone, iPhone Duo, iPad or Android (phones, tablets and Android TV). {TRY}.</span></li>
   <li><span><strong>Add playlist, then Jellyfin or Emby.</strong> Enter your server's address, your username and password.</span></li>
   <li><span><strong>Name it</strong> and pick a colour and icon for the sidebar.</span></li>
 </ol>
@@ -456,7 +456,7 @@ JELLY_NOTE = f"Jellyfin is a trademark of the Jellyfin project; Swiftfin is its 
 TIVIMATE_FAQ = [
     ("Is there an official TiviMate app for Apple TV or iPhone?", "No. TiviMate's website says the app is intended for Android TV and is installed from Google Play or as an APK. There is no official TiviMate app on the App Store."),
     ("Will my existing playlist work in Lumavu?", "If you have an M3U playlist or an Xtream Codes login, add it in Lumavu the same way you would in any other player. Lumavu doesn't include anything to watch, and it doesn't receive your playlist: the details stay on your device."),
-    ("Does Lumavu work on Android TV?", "No. Lumavu is an Apple app, for iPhone, iPhone Duo, iPad and Apple TV. If you already use TiviMate on Android TV, you can keep it there and use Lumavu on your Apple devices."),
+    ("Does Lumavu work on Android TV?", "Yes. Lumavu is on Google Play for Android (phones, tablets and Android TV), as well as on iPhone, iPhone Duo, iPad and Apple TV. If you already use TiviMate on Android TV, you can keep it there and use Lumavu on your other devices, or try Lumavu on Android TV too."),
     ("Does Lumavu include anything to watch?", "No. It is a player for the playlist or server you already have."),
 ]
 
@@ -555,16 +555,16 @@ COMPARE_PAGES = [
       ("price", "Price"), ("faq", "Questions")],
      TIVIMATE,
      {"show_eyebrow": True, "crumb": "Lumavu vs TiviMate", "app_ld": True, "modified": SITE_UPDATED, "published": "2026-11-16",
-      "description": "TiviMate is an IPTV player for Android TV, not iPhone, iPhone Duo or Apple TV. Lumavu is a player for the same M3U or Xtream playlist on those Apple devices. Free, no ads, no account.",
+      "description": "TiviMate is an IPTV player for Android TV, not iPhone, iPhone Duo or Apple TV. Lumavu is a player for the same M3U or Xtream playlist on iPhone, iPhone Duo, iPad, Apple TV and Android. Free, no ads, no account.",
       "og_title": "Lumavu vs TiviMate",
-      "og_description": "TiviMate is for Android TV. Lumavu is a player for iPhone, iPhone Duo, iPad and Apple TV. Bring your own playlist.",
+      "og_description": "TiviMate is for Android TV. Lumavu is a player for iPhone, iPhone Duo, iPad, Apple TV and Android. Bring your own playlist.",
       "faq": TIVIMATE_FAQ}),
     ("iptv-smarters-alternative.html", "IPTV Smarters Alternative for iPhone, iPhone Duo and Apple TV | Lumavu", "Compare", "An IPTV Smarters alternative for iPhone and Apple TV",
      [("smarters", "Smarters Player Lite"), ("why", "Why switch"), ("compare", "How they compare"), ("move", "Moving your playlist"),
       ("price", "Price"), ("faq", "Questions")],
      SMARTERS,
      {"show_eyebrow": True, "crumb": "IPTV Smarters alternative", "app_ld": True, "modified": SITE_UPDATED, "published": "2026-11-16",
-      "description": "Looking for an IPTV Smarters alternative on iPhone, iPhone Duo or Apple TV? Lumavu is a player for the M3U playlist or Xtream login you already have. No ads, no account, no tracking.",
+      "description": "Looking for an IPTV Smarters alternative on iPhone, iPhone Duo, iPad, Apple TV or Android? Lumavu is a player for the M3U playlist or Xtream login you already have. No ads, no account, no tracking.",
       "og_title": "An IPTV Smarters alternative for iPhone and Apple TV",
       "og_description": "Lumavu is a player for the playlist you already have: no ads, no account, no tracking.",
       "faq": SMARTERS_FAQ}),
