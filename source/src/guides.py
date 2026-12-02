@@ -9,7 +9,7 @@ import compare
 from compare import STORE, PLAY, CTA, TRY, TRY_APPLE, TIVIMATE, SMARTERS
 
 CHECKED = "27 November 2026"
-SITE_UPDATED = "2026-12-01"
+SITE_UPDATED = "2026-12-02"
 
 PILLAR = "best-iptv-player-iphone-ipad-apple-tv.html"
 DUO = "best-iptv-player-iphone-duo.html"
@@ -17,6 +17,7 @@ DUO_APPS = "iphone-duo-video-player-apps.html"
 M3U = "m3u-player-iphone.html"
 XTREAM = "xtream-codes-player-apple-tv.html"
 JELLY = "best-jellyfin-player-apple-tv.html"
+JIPTV = "jellyfin-and-iptv-in-one-app.html"
 
 AS = {
     "uhf": "https://apps.apple.com/us/app/uhf-love-your-iptv-player/id6443751726",
@@ -49,6 +50,7 @@ ALSO = f"""
   <li>{L(M3U, "M3U player for iPhone and iPad")} — how to open an M3U or M3U8 link</li>
   <li>{L(XTREAM, "Xtream Codes player for Apple TV")} — signing in with a server, username and password</li>
   <li>{L(JELLY, "Jellyfin players for Apple TV")} — Swiftfin, Infuse, Chromareel and Lumavu, after Prism</li>
+  <li>{L(JIPTV, "Jellyfin and IPTV in one app")} — a Jellyfin or Emby server and an M3U or Xtream source together</li>
   <li>{L("lumavu-vs-tivimate.html", "Lumavu vs TiviMate")} — for people moving from Android TV</li>
   <li>{L("iptv-smarters-alternative.html", "An IPTV Smarters alternative")} — without ads or an account</li>
 </ul>
@@ -89,7 +91,7 @@ PILLAR_HTML = f"""
     <tr><th scope="col">App</th><th scope="col">Devices</th><th scope="col">What you can add</th><th scope="col">iPhone Duo</th><th scope="col">Price</th><th scope="col">Ads and tracking</th><th scope="col">Last update · needs</th></tr>
   </thead>
   <tbody>
-    <tr><th scope="row">Lumavu</th><td>iPhone, iPhone Duo, iPad, Apple TV (Mac to follow)</td><td>M3U, Xtream Codes, Jellyfin, Emby</td><td>Made for it: book, tabletop, open and closed layouts; Multiview splits at the fold</td><td>Free; Pro £2.99/month, £19.99/year or £49.99 once (UK)</td><td>No ads, no account. Privacy label: data not collected</td><td>20 Nov 2026 · iOS and tvOS 18</td></tr>
+    <tr><th scope="row">Lumavu</th><td>iPhone, iPhone Duo, iPad, Apple TV (Mac to follow); also Android, see below</td><td>M3U, Xtream Codes, Jellyfin, Emby</td><td>Made for it: book, tabletop, open and closed layouts; Multiview splits at the fold</td><td>Free; Pro £2.99/month, £19.99/year or £49.99 once (UK)</td><td>No ads, no account. Privacy label: data not collected</td><td>20 Nov 2026 · iOS and tvOS 18</td></tr>
     <tr><th scope="row">{a(AS["uhf"], "UHF")}</th><td>iPhone, iPad, Apple TV</td><td>M3U8, Xtream, Plex, Jellyfin, Emby</td><td>Release notes (2.5.0, 31 Oct): "various changes to better support" iPhone Duo</td><td>Free; Pro $1.99/month, $17.99/year or $49.99 lifetime (US)</td><td>Listing: Pro has "zero ads and watermarks"</td><td>24 Nov 2026 · iOS 16</td></tr>
     <tr><th scope="row">{a(AS["iptvx"], "IPTVX")}</th><td>iPhone, iPad, Apple TV</td><td>Xtream, M3U, M3U8, Plex, SMB</td><td>Not mentioned in the listing</td><td>Free with ads; Full from $3.99/month or $28.99/year (US)</td><td>Privacy label includes "Data Used to Track You"</td><td>22 Nov 2026 · iOS 16</td></tr>
     <tr><th scope="row">{a(AS["smarters"], "Smarters Player Lite")}</th><td>iPhone, iPad, Apple TV</td><td>M3U, JSON and "other standard formats"</td><td>Not mentioned in the listing</td><td>Free; Premium $1.99 once (US)</td><td>Privacy label includes "Data Used to Track You"</td><td>26 Nov 2026 · iOS 15.6</td></tr>
@@ -130,11 +132,22 @@ PILLAR_HTML = f"""
 <h2 id="gse">GSE Smart IPTV Pro</h2>
 <p>{a(AS["gse"], "GSE Smart IPTV Pro")} ($2.99) is a long-standing player with M3U, JSON and Xtream, an XMLTV guide, AirPlay, Chromecast and recording. The App Store shows its last update on 14 November 2022, so expect rough edges on new devices. Several unrelated apps now use "GSE" in their names.</p>
 
+<h2 id="lumavu-android">Lumavu on Android</h2>
+<p>Lumavu is also on Google Play, for Android phones, tablets and Android TV. Its {a(PLAY, "Google Play listing")}, read on 2 December 2026, describes the same idea as the Apple apps: you add your own M3U link, Xtream Codes login, or Jellyfin or Emby server, and Lumavu lays it out with a TV guide, films and series that remember where you stopped, catch-up where your source keeps an archive, parental controls that lock a category behind a PIN, Multiview for up to four streams at once, and a backup of your playlists, favourites and settings.</p>
+<ul>
+  <li><strong>On a phone or tablet</strong> you can also download films and episodes, record programmes, and keep watching in Picture in Picture.</li>
+  <li><strong>On Android TV</strong> with Google TV, Lumavu adds the films and episodes you're part way through to the TV's own Continue watching row.</li>
+  <li><strong>Lumavu Pro on Android</strong> is bought through Google Play. It adds as many playlists as you like, the whole week's guide, guides of your own, as many favourites lists as you like, and reminders. It's a separate purchase from Pro on Apple devices.</li>
+  <li><strong>No account, and no sync between devices.</strong> Your playlists stay on the device, and Android and Apple devices don't share playlists, lists or purchases.</li>
+</ul>
+<p>This guide compares players on Apple devices, because that's where the App Store listings we checked are. We haven't compared Android players, so we make no claims about how Lumavu stacks up against other apps there. If you're coming from TiviMate, see {L("lumavu-vs-tivimate.html", "Lumavu vs TiviMate")}.</p>
+{CTA}
+
 <h2 id="android">TiviMate, Televizo and other Android players</h2>
 <p>TiviMate and Televizo are Android players. Neither has an official App Store app, and apps with similar names on the App Store come from unrelated developers. If you're moving from TiviMate, see {L("lumavu-vs-tivimate.html", "Lumavu vs TiviMate")}.</p>
 
 <h2 id="servers">If you mostly use Jellyfin, Emby or Plex</h2>
-<p>A dedicated media-server client may suit you better than an IPTV player. Swiftfin is the official Jellyfin app, Infuse covers Jellyfin, Emby, Plex and network shares, and Chromareel is a new Jellyfin app made for iPhone Duo. Prism, a popular hub app, stopped working around 16 November 2026. We compare them in {L(JELLY, "Jellyfin players for Apple TV")}.</p>
+<p>A dedicated media-server client may suit you better than an IPTV player. Swiftfin is the official Jellyfin app, Infuse covers Jellyfin, Emby, Plex and network shares, and Chromareel is a new Jellyfin app made for iPhone Duo. Prism, a popular hub app, stopped working around 16 November 2026. We compare them in {L(JELLY, "Jellyfin players for Apple TV")}. If you want Jellyfin or Emby and an IPTV playlist in one app, see {L(JIPTV, "Jellyfin and IPTV in one app")}.</p>
 
 <h2 id="choose">How to choose</h2>
 <ol class="steps">
@@ -149,6 +162,7 @@ PILLAR_FAQ = [
     ("What is the best IPTV app for iPhone?", "For most people it's UHF, IPTVX or Lumavu. UHF has the longest feature list, IPTVX the most polished look, and Lumavu is free with no ads or account and has the best iPhone Duo layout we found. All three play M3U links and Xtream Codes logins."),
     ("What is the best IPTV app for Apple TV?", "UHF is the most actively updated tvOS player and runs back to tvOS 16. Lumavu needs tvOS 18 and adds Jellyfin and Emby films and series next to your playlist. Smarters Player Lite is the simplest."),
     ("Is there a free IPTV player with no ads on iPhone?", "Lumavu is free with no ads and no account, with one playlist on each device. UHF's free tier is also usable, with ads removed in Pro."),
+    ("Is Lumavu available on Android?", "Yes. Lumavu is on Google Play for Android phones, tablets and Android TV, and plays M3U, Xtream Codes, Jellyfin and Emby sources. It's a separate purchase from Pro on Apple devices, and playlists don't sync between Android and Apple."),
     ("Is TiviMate available on iPhone or Apple TV?", "No. TiviMate is an Android TV app. Apps with similar names on the App Store are from unrelated developers."),
     ("Do IPTV player apps include anything to watch?", "No. Every app here, Lumavu included, is a player for a playlist or server you already have."),
     ("Which IPTV player works best on iPhone Duo?", "Lumavu has dedicated book, tabletop, open and closed layouts, and Multiview splits at the fold. Several other players, including UHF, Fast Player and SWIPTV, also mention iPhone Duo support."),
@@ -423,7 +437,7 @@ JELLY_HTML = f"""
 
 <h2 id="lumavu">Lumavu</h2>
 <p>Lumavu is an IPTV player for iPhone, iPhone Duo, iPad and Apple TV that also signs in to Jellyfin and Emby. You get your films and series, with posters, seasons and resume, next to any M3U or Xtream playlist, in one app. Movies and episodes from Jellyfin 10.11 and later play, and Jellyfin and Emby sign-ins are only ever sent to your own server. Live TV from Jellyfin or Emby isn't available yet.</p>
-<p>It runs on tvOS 18, so it works on Apple TVs that can't install the current Swiftfin. With Lumavu Pro, downloads on iPhone and iPad carry your place back to the streamed copy, and iCloud sync keeps servers and progress the same on every device.</p>
+<p>For the setup and what's free or Pro, see {L(JIPTV, "Jellyfin and IPTV in one app")}. It runs on tvOS 18, so it works on Apple TVs that can't install the current Swiftfin. With Lumavu Pro, downloads on iPhone and iPad carry your place back to the streamed copy, and iCloud sync keeps servers and progress the same on every device.</p>
 
 <h2 id="setup">Adding a Jellyfin or Emby server to Lumavu</h2>
 <ol class="steps">
@@ -467,6 +481,83 @@ SMARTERS_FAQ = [
     ("Does Lumavu include anything to watch?", "No. It is a player for the playlist or server you already have."),
 ]
 
+# ---------------------------------------------------------------------------------------------------------------
+# Jellyfin and IPTV in one app
+# ---------------------------------------------------------------------------------------------------------------
+
+JIPTV_HTML = f"""
+<p class="updated">Updated 2 December 2026. What Lumavu does is from its {a(STORE, "App Store listing")} and release notes, its {a(PLAY, "Google Play listing")} and our {L("support.html", "support page")}. Disclosure: we make Lumavu.</p>
+<div class="summary">
+  <p><strong>The short version.</strong> Lumavu is a player for iPhone, iPhone Duo, iPad, Apple TV and Android that takes a Jellyfin or Emby server <em>and</em> an M3U or Xtream source. Each one is added as its own playlist, with its own colour and icon in the sidebar, so you switch between your films and series on the server and your live TV, guide and catch-up without leaving the app. The free app holds one playlist on each device; Lumavu Pro lets you add as many as you like. {PLAYER_ONLY}</p>
+</div>
+
+<h2 id="what">What "in one app" means</h2>
+<p>You add each source with Add playlist, choosing Xtream Codes, M3U (a link or a file), Jellyfin or Emby. They then sit together in the sidebar, and you give each a name, a colour and an icon so you can tell them apart.</p>
+<ul>
+  <li><strong>From Jellyfin or Emby</strong> you get your own films and series, with their artwork, seasons and resume. Movies and episodes from Jellyfin 10.11 and later play.</li>
+  <li><strong>From an M3U link or an Xtream Codes login</strong> you get live TV with a guide, and, where the source has them, films, series and catch-up. If an M3U link turns out to be an Xtream account underneath, Lumavu notices and signs in as Xtream.</li>
+  <li><strong>Each is its own entry.</strong> Every source shows as its own playlist in the sidebar, so you pick the one you want.</li>
+  <li><strong>Your server's sign-in only goes to your server.</strong> Lumavu connects straight from your device, and removing the playlist signs it out.</li>
+</ul>
+
+<h2 id="pro">What you need: one playlist is free, more is Pro</h2>
+<p>Lumavu is free to use with one playlist on each device, one favourites list and the guide from yesterday to tomorrow. To have a Jellyfin or Emby server and an IPTV source in the app at the same time, you need a second playlist, which is part of <strong>Lumavu Pro</strong>. Pro also adds the whole week's guide with reminders, Multiview, recordings, downloads and sync on Apple devices. Prices are on the {a(STORE, "App Store")} and {a(PLAY, "Google Play")}, and vary by country.</p>
+<p>One Pro purchase covers every Apple device on the same Apple Account. On Android, Pro is bought through Google Play and is a separate purchase.</p>
+
+<h2 id="setup">Setting it up</h2>
+<ol class="steps">
+  <li><span><strong>Install Lumavu</strong> on iPhone, iPhone Duo, iPad, Apple TV or Android (phones, tablets and Android TV). {TRY}.</span></li>
+  <li><span><strong>Add your server.</strong> Choose Add playlist, then Jellyfin or Emby, and enter your server's address, username and password.</span></li>
+  <li><span><strong>Add your IPTV source.</strong> Choose Add playlist again, then Xtream Codes, or M3U with a link or a file. {L(M3U, "How to open an M3U link")} and {L(XTREAM, "how to sign in with Xtream Codes")} cover the details. If your M3U has no guide, add the XMLTV link in the playlist's settings.</span></li>
+  <li><span><strong>Name each one</strong> and pick a colour and an icon. They show in the sidebar.</span></li>
+</ol>
+{CTA}
+
+<h2 id="devices">On each device</h2>
+<div class="cmp-wrap">
+<table class="cmp">
+  <thead>
+    <tr><th scope="col">Device</th><th scope="col">What to know</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">iPhone and iPad</th><td>Needs iOS or iPadOS 18. Pro adds iCloud sync, so servers, playlists and progress follow you across your Apple devices.</td></tr>
+    <tr><th scope="row">iPhone Duo</th><td>Made for it. Closed, the outside screen shows the iPhone layout. Open, the inside screen switches to the iPad layout, with your playlists in a sidebar. Hold it like a book and the sidebar fills the left half, clear of the crease; stand it on a table and the picture sits on top with the controls on the base. See {L(DUO, "Lumavu on iPhone Duo")}.</td></tr>
+    <tr><th scope="row">Apple TV</th><td>Needs tvOS 18, so it runs on Apple TVs that can't install the current Swiftfin. You can add the server and playlists on the TV, or add them on an iPhone and let Pro's iCloud sync bring them across.</td></tr>
+    <tr><th scope="row">Android phones, tablets and Android TV</th><td>On Google Play. It plays M3U, Xtream Codes, Jellyfin and Emby sources. Android doesn't sync, so add each playlist on each device, and Pro there is a separate purchase.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="limits">What it doesn't do yet</h2>
+<ul>
+  <li><strong>Jellyfin and Emby live TV.</strong> Films and series work today; live TV from those servers isn't there yet. If you need Jellyfin live TV, Swiftfin has it.</li>
+  <li><strong>Plex.</strong> Lumavu doesn't connect to Plex.</li>
+  <li><strong>Sync between Android and Apple devices.</strong> They don't share playlists, lists or purchases.</li>
+</ul>
+<p>If you mostly use Jellyfin and want a dedicated client, {L(JELLY, "Jellyfin players for Apple TV")} compares Swiftfin, Infuse, Chromareel and Lumavu.</p>
+
+<h2 id="choose">Who this suits</h2>
+<ul>
+  <li><strong>You run Jellyfin or Emby and also have an M3U link or Xtream login</strong> and want one app for both on your phone, tablet and TV.</li>
+  <li><strong>You use iPhone Duo or Apple TV</strong> and want the same app on both.</li>
+  <li><strong>You're moving from a Jellyfin-only app</strong> and want a place for your IPTV source too.</li>
+</ul>
+<p>If you only use Jellyfin, a dedicated Jellyfin client may fit better. You can install more than one; they can all point at the same server.</p>
+"""
+
+JIPTV_FAQ = [
+    ("Can I use Jellyfin and IPTV in the same app?", "Yes. In Lumavu, add your Jellyfin or Emby server as one playlist and your M3U link or Xtream Codes login as another. Each shows in the sidebar with its own colour and icon, and you switch between them."),
+    ("Do I need Lumavu Pro to add both?", "Yes. The free app holds one playlist on each device, and a second playlist is part of Lumavu Pro."),
+    ("Does Lumavu work with Emby as well as Jellyfin?", "Yes, for films and series, on iPhone, iPhone Duo, iPad, Apple TV and Android."),
+    ("Does Lumavu play live TV from Jellyfin or Emby?", "Not yet. Films and series from Jellyfin and Emby work today. Live TV, a guide and catch-up come from an M3U or Xtream source."),
+    ("Which Jellyfin versions does it play?", "Movies and episodes from Jellyfin 10.11 and later play."),
+    ("Is Lumavu on Android?", "Yes. It's on Google Play for Android phones, tablets and Android TV, with M3U, Xtream Codes, Jellyfin and Emby sources. It's a separate purchase from Pro on Apple devices."),
+    ("Will my playlists sync between my iPhone and my Android device?", "No. Pro on Apple devices syncs through iCloud, but Android doesn't sync, and Android and Apple devices don't share playlists, lists or purchases. Add each playlist on each device."),
+    ("Is my Jellyfin password sent anywhere else?", "No. Lumavu connects straight from your device to your server, and the sign-in key is only ever sent to your own server."),
+    ("Does Lumavu include anything to watch?", "No. It's a player for the server or playlist you already have."),
+]
+JIPTV_NOTE = f"Jellyfin is a trademark of the Jellyfin project; Swiftfin is its official companion app. Emby, Plex, Infuse and Chromareel are trademarks of their owners. Lumavu is not affiliated with any of them. {PLAYER_ONLY} {TM_APPLE}"
+
 # (filename, short name for footers and the 404 page)
 COMPARE_LINKS = [
     (PILLAR, "Best IPTV players"),
@@ -475,6 +566,7 @@ COMPARE_LINKS = [
     (M3U, "M3U on iPhone"),
     (XTREAM, "Xtream on Apple TV"),
     (JELLY, "Jellyfin on Apple TV"),
+    (JIPTV, "Jellyfin + IPTV"),
     ("lumavu-vs-tivimate.html", "vs TiviMate"),
     ("iptv-smarters-alternative.html", "Smarters alternative"),
 ]
@@ -494,7 +586,7 @@ COMPARE_PAGES = [
          "Best IPTV players for iPhone, iPhone Duo, iPad, Apple TV and Android",
          "Best IPTV player apps for iPhone, iPhone Duo, iPad, Apple TV and Android (2026)",
          [("pick", "Quick picks"), ("compare", "Compared"), ("lumavu", "Lumavu"), ("uhf", "UHF"), ("iptvx", "IPTVX"),
-          ("smarters", "Smarters"), ("iplaytv", "iPlayTV"), ("gse", "GSE"), ("android", "TiviMate"), ("choose", "How to choose")],
+          ("smarters", "Smarters"), ("iplaytv", "iPlayTV"), ("gse", "GSE"), ("lumavu-android", "Lumavu on Android"), ("android", "TiviMate"), ("choose", "How to choose")],
          PILLAR_HTML, PILLAR_FAQ, PILLAR_NOTE,
          "The best IPTV players for iPhone, iPhone Duo, iPad and Apple TV in 2026, with Lumavu also on Android: UHF, IPTVX, Smarters Player Lite, iPlayTV, GSE and Lumavu compared on price, ads, sources and iPhone Duo support.",
          "Best IPTV player apps for iPhone, iPhone Duo, iPad, Apple TV and Android (2026)",
@@ -550,6 +642,17 @@ COMPARE_PAGES = [
          "Jellyfin players for Apple TV, after Prism",
          "Swiftfin, Infuse, Chromareel and Lumavu compared, and what to use now Prism has shut down.",
          published="2026-11-16"),
+    page(JIPTV,
+         "Jellyfin & IPTV in One App: iPhone, iPhone Duo, Apple TV, Android",
+         "Jellyfin and IPTV in one app",
+         "Jellyfin and IPTV in one app, on iPhone, iPhone Duo, iPad, Apple TV and Android",
+         [("what", "What it means"), ("pro", "What you need"), ("setup", "Setting it up"), ("devices", "On each device"),
+          ("limits", "What it doesn't do"), ("choose", "Who it suits")],
+         JIPTV_HTML, JIPTV_FAQ, JIPTV_NOTE,
+         "How to play a Jellyfin or Emby server and an M3U or Xtream source in one app, Lumavu, on iPhone, iPhone Duo, iPad, Apple TV and Android. One playlist is free; Pro adds more. A player only.",
+         "Jellyfin and IPTV in one app, on iPhone, iPhone Duo, iPad, Apple TV and Android",
+         "Add a Jellyfin or Emby server and an M3U or Xtream source to Lumavu and switch between them. What's free, what's Pro, and what it doesn't do yet.",
+         published="2026-12-02"),
     ("lumavu-vs-tivimate.html", "Lumavu vs TiviMate: iPhone, iPhone Duo, Apple TV & Android", "Compare", "Lumavu vs TiviMate",
      [("apple", "On Apple devices?"), ("purpose", "What they're for"), ("compare", "How they compare"), ("fit", "When Lumavu fits"),
       ("price", "Price"), ("faq", "Questions")],
