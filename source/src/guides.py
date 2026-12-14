@@ -9,7 +9,7 @@ import compare
 from compare import STORE, PLAY, CTA, TRY, TRY_APPLE, TIVIMATE, SMARTERS
 
 CHECKED = "27 November 2026"
-SITE_UPDATED = "2026-12-02"
+SITE_UPDATED = "2026-12-14"
 
 PILLAR = "best-iptv-player-iphone-ipad-apple-tv.html"
 DUO = "best-iptv-player-iphone-duo.html"
@@ -18,6 +18,7 @@ M3U = "m3u-player-iphone.html"
 XTREAM = "xtream-codes-player-apple-tv.html"
 JELLY = "best-jellyfin-player-apple-tv.html"
 JIPTV = "jellyfin-and-iptv-in-one-app.html"
+INFUSE = "infuse-alternative.html"
 
 AS = {
     "uhf": "https://apps.apple.com/us/app/uhf-love-your-iptv-player/id6443751726",
@@ -51,6 +52,7 @@ ALSO = f"""
   <li>{L(XTREAM, "Xtream Codes player for Apple TV")} — signing in with a server, username and password</li>
   <li>{L(JELLY, "Jellyfin players for Apple TV")} — Swiftfin, Infuse, Chromareel and Lumavu, after Prism</li>
   <li>{L(JIPTV, "Jellyfin and IPTV in one app")} — a Jellyfin or Emby server and an M3U or Xtream source together</li>
+  <li>{L(INFUSE, "An Infuse alternative")} — Lumavu and Infuse side by side, with where Infuse is stronger</li>
   <li>{L("lumavu-vs-tivimate.html", "Lumavu vs TiviMate")} — for people moving from Android TV</li>
   <li>{L("iptv-smarters-alternative.html", "An IPTV Smarters alternative")} — without ads or an account</li>
 </ul>
@@ -147,7 +149,7 @@ PILLAR_HTML = f"""
 <p>TiviMate and Televizo are Android players. Neither has an official App Store app, and apps with similar names on the App Store come from unrelated developers. If you're moving from TiviMate, see {L("lumavu-vs-tivimate.html", "Lumavu vs TiviMate")}.</p>
 
 <h2 id="servers">If you mostly use Jellyfin, Emby or Plex</h2>
-<p>A dedicated media-server client may suit you better than an IPTV player. Swiftfin is the official Jellyfin app, Infuse covers Jellyfin, Emby, Plex and network shares, and Chromareel is a new Jellyfin app made for iPhone Duo. Prism, a popular hub app, stopped working around 16 November 2026. We compare them in {L(JELLY, "Jellyfin players for Apple TV")}. If you want Jellyfin or Emby and an IPTV playlist in one app, see {L(JIPTV, "Jellyfin and IPTV in one app")}.</p>
+<p>A dedicated media-server client may suit you better than an IPTV player. Swiftfin is the official Jellyfin app, Infuse covers Jellyfin, Emby, Plex and network shares, and Chromareel is a new Jellyfin app made for iPhone Duo. Prism, a popular hub app, stopped working around 16 November 2026. We compare them in {L(JELLY, "Jellyfin players for Apple TV")}. If you're weighing up Infuse in particular, see {L(INFUSE, "an Infuse alternative")}. If you want Jellyfin or Emby and an IPTV playlist in one app, see {L(JIPTV, "Jellyfin and IPTV in one app")}.</p>
 
 <h2 id="choose">How to choose</h2>
 <ol class="steps">
@@ -430,7 +432,7 @@ JELLY_HTML = f"""
 <p>Swiftfin is the official Jellyfin app for iPhone, iPad and Apple TV, and it's free and open source. Its listing describes a native player for a Jellyfin server you run, with live TV and recordings from that server. The current Apple TV version needs tvOS 26.1 or later. If you only use Jellyfin and your Apple TV is up to date, it's the natural place to start.</p>
 
 <h2 id="infuse">Infuse</h2>
-<p>Infuse, by Firecore, connects to Jellyfin, Emby and Plex, as well as folders on a Mac, PC or NAS and several cloud drives. Playback is its strength, with a long list of file formats; Infuse Pro adds Dolby Vision, Dolby Atmos passthrough, AirPlay, iCloud library sync and cloud streaming. Its 23 November 2026 update added native live previews from Plex, Emby and Jellyfin, and improved iPhone Duo support.</p>
+<p>Infuse, by Firecore, connects to Jellyfin, Emby and Plex, as well as folders on a Mac, PC or NAS and several cloud drives. Playback is its strength, with a long list of file formats; Infuse Pro adds Dolby Vision, Dolby Atmos passthrough, AirPlay, iCloud library sync and cloud streaming. Its 23 November 2026 update added native live previews from Plex, Emby and Jellyfin, and improved iPhone Duo support. We set Infuse and Lumavu side by side in {L(INFUSE, "an Infuse alternative")}.</p>
 
 <h2 id="chromareel">Chromareel</h2>
 <p>Chromareel launched on 26 November 2026 as a free Jellyfin app for iPhone and Apple TV. Its listing describes a home screen built around Continue Watching and Next Up, recommendations from what you watch, Skip Intro and Skip Credits from your server's markers, downloads as a one-time unlock on iPhone, and layouts made for iPhone Duo. It needs iOS 26, and it's brand new, so it has no ratings yet.</p>
@@ -559,6 +561,111 @@ JIPTV_FAQ = [
 JIPTV_NOTE = f"Jellyfin is a trademark of the Jellyfin project; Swiftfin is its official companion app. Emby, Plex, Infuse and Chromareel are trademarks of their owners. Lumavu is not affiliated with any of them. {PLAYER_ONLY} {TM_APPLE}"
 
 # (filename, short name for footers and the 404 page)
+# ---------------------------------------------------------------------------------------------------------------
+# Infuse alternative
+# ---------------------------------------------------------------------------------------------------------------
+
+FC = "https://firecore.com/infuse"
+FC_REL = "https://firecore.com/releases"
+FC_FORUM = "https://community.firecore.com/t/m3u-playlist-support/14097?page=12"
+INFUSE_CHECKED = "14 December 2026"
+
+INFUSE_HTML = f"""
+<p class="updated">Checked {INFUSE_CHECKED}. Facts about Infuse come from Firecore's own pages: its {a(FC, "Infuse page")} and its {a(FC_REL, "release notes")}. Facts about Lumavu are from its {a(STORE, "App Store")} and {a(PLAY, "Google Play")} listings and this site. Disclosure: we make Lumavu.</p>
+<div class="summary">
+  <p><strong>The short version.</strong> Infuse is one of the best-known video players on Apple devices, and for a Jellyfin or Emby server it's a strong choice. Plex, file shares, cloud drives and a long list of video formats are all things it does and Lumavu doesn't. <strong>Lumavu</strong> is a different kind of player: it plays a Jellyfin or Emby server <em>and</em> an M3U or Xtream source, with a TV guide and catch-up for the live side, on iPhone, iPhone Duo, iPad, Apple TV and Android. Choose it if that's what you're missing, or you want a free player that holds one source to start with. You can also install both. {PLAYER_ONLY}</p>
+</div>
+
+<h2 id="stronger">Where Infuse is stronger</h2>
+<p>If any of these matter to you, Infuse is probably the better fit. Each is from Firecore's page.</p>
+<ul>
+  <li><strong>Plex, and files on your own network.</strong> Infuse connects to Plex, Emby and Jellyfin, and also to a Mac, PC or NAS over SMB, NFS, FTP and WebDAV, and to UPnP/DLNA. Lumavu connects to Jellyfin and Emby only.</li>
+  <li><strong>Cloud drives.</strong> Dropbox, Google Drive, OneDrive, Box and others are listed, as part of Pro.</li>
+  <li><strong>File formats and picture quality.</strong> Firecore lists a long run of video formats, including MKV, MP4, ISO, VIDEO_TS and BDMV, plus Dolby Vision (profiles 5 and 8), HDR10, HDR10+ and HLG, and Dolby Atmos (E-AC3) passthrough on a compatible receiver.</li>
+  <li><strong>Library extras.</strong> Collections and playlists, Trakt scrobbling, intro and credit skipping, subtitle downloads from OpenSubtitles, and AI video upscaling.</li>
+  <li><strong>More Apple devices.</strong> Firecore lists iPhone, iPad, Apple TV, Mac and Apple Vision Pro. Lumavu's Mac version is still to come.</li>
+</ul>
+
+<h2 id="compare">Infuse and Lumavu at a glance</h2>
+<div class="cmp-wrap">
+<table class="cmp">
+  <thead>
+    <tr><th scope="col"></th><th scope="col">Infuse</th><th scope="col">Lumavu</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">What it is</th><td>A general video player for media on your devices, network, servers and cloud</td><td>A player for a Jellyfin or Emby server and for M3U or Xtream sources</td></tr>
+    <tr><th scope="row">Jellyfin and Emby</th><td>Yes</td><td>Yes, for films and series (Jellyfin 10.11 or later). No Jellyfin or Emby live TV yet</td></tr>
+    <tr><th scope="row">Plex</th><td>Yes</td><td>No</td></tr>
+    <tr><th scope="row">File shares and cloud drives</th><td>SMB, NFS, FTP, WebDAV, UPnP/DLNA; cloud drives in Pro</td><td>No. Sources are M3U (a link or a file), Xtream Codes, Jellyfin and Emby</td></tr>
+    <tr><th scope="row">M3U and Xtream live TV</th><td>"Basic support" for M3U and M3U8 files since version 8.5.6 (30 September 2026). Firecore's staff said on its forum on 2 October that live streams weren't supported yet. Xtream Codes isn't listed on Firecore's Infuse page</td><td>Live TV with a TV guide, catch-up where your source offers it, and films and series, from M3U and Xtream Codes</td></tr>
+    <tr><th scope="row">Video formats</th><td>A long list including MKV, ISO and BDMV, with Dolby Vision and Atmos in Pro</td><td>HLS and MP4 in Apple's own player; MKV, AVI, MPEG-TS, WebM and others in Lumavu's second engine. Dolby Vision isn't listed on Lumavu's pages</td></tr>
+    <tr><th scope="row">Platforms</th><td>iPhone, iPad, Apple TV, Mac, Apple Vision Pro</td><td>iPhone, iPhone Duo, iPad, Apple TV, and Android phones, tablets and Android TV. Mac to follow</td></tr>
+    <tr><th scope="row">iPhone Duo</th><td>Support added in 8.5.9 (26 October 2026), improved in 8.5.10 and 8.5.11, and a brightness-gesture fix in 8.5.12 (7 December)</td><td>Made for it: book and tabletop layouts, open and closed, and Multiview that splits at the fold</td></tr>
+    <tr><th scope="row">Needs</th><td>iOS and iPadOS 18, tvOS 18.5</td><td>iOS and iPadOS 18, tvOS 18</td></tr>
+    <tr><th scope="row">Free or paid</th><td>Free to download. Pro: $1.99 a month, $16.99 a year or $99.99 once, for more formats, AirPlay and Google Cast, Dolby Vision and Atmos, cloud drives and iCloud sync</td><td>Free, with one playlist on each device, one favourites list and the guide from yesterday to tomorrow. Pro: £2.99 a month, £19.99 a year (7 days free for new subscribers) or £49.99 once (UK App Store), for more playlists, the whole week's guide, Multiview, recordings, downloads and Apple sync</td></tr>
+    <tr><th scope="row">Subtitles</th><td>Your own, or one-tap downloads from OpenSubtitles</td><td>Live subtitles written on the device from what's being said, with translation on iPhone and iPad on iOS 26 or later</td></tr>
+    <tr><th scope="row">Ads and tracking</th><td>Firecore: no ads, no tracking, no harvesting of library info</td><td>No ads, no account. Privacy label: data not collected</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Infuse prices are the dollar prices on Firecore's page, and Lumavu's are UK App Store prices, so they aren't a like-for-like comparison. Check your own store before buying either.</p>
+{CTA}
+
+<h2 id="lumavu">Where Lumavu fits</h2>
+<p>Lumavu is a player for iPhone, iPhone Duo, iPad, Apple TV and Android. You add an M3U link, an Xtream Codes login, or a Jellyfin or Emby server, and it lays the source out with a TV guide, catch-up where the source offers it, films and series that remember where you stopped, favourites and a PIN lock on categories.</p>
+<ul>
+  <li><strong>Live TV from an M3U or Xtream source.</strong> If you have a playlist or an Xtream login as well as a Jellyfin or Emby server, Lumavu handles both in one app. See {L(JIPTV, "Jellyfin and IPTV in one app")}.</li>
+  <li><strong>Android as well as Apple devices.</strong> Lumavu is on Google Play for Android phones, tablets and Android TV. Firecore lists Apple platforms only for Infuse.</li>
+  <li><strong>Made for iPhone Duo.</strong> Hold it like a book and the sidebar fills the left half, clear of the crease. Stand it on a table and the picture sits on top with the controls on the base. Multiview splits at the fold. See {L(DUO, "Lumavu on iPhone Duo")}.</li>
+  <li><strong>A free start.</strong> The free app has no ads and no account, and holds one playlist on each device, with Picture in Picture and AirPlay included.</li>
+  <li><strong>tvOS 18.</strong> It runs on Apple TVs on tvOS 18, where Infuse needs 18.5.</li>
+</ul>
+
+<h2 id="gaps">Where Lumavu falls short</h2>
+<ul>
+  <li><strong>No Jellyfin or Emby live TV yet.</strong> Films and series work today. If you need live TV from a Jellyfin server, Swiftfin has it.</li>
+  <li><strong>No Plex</strong>, and no file shares or cloud drives.</li>
+  <li><strong>One playlist is free.</strong> The free app holds one playlist on each device, so having a Jellyfin or Emby server and an M3U or Xtream source together needs Lumavu Pro.</li>
+  <li><strong>No sync between Android and Apple devices.</strong> Pro on Apple devices syncs through iCloud, but Android doesn't sync, and Pro there is a separate purchase through Google Play.</li>
+  <li><strong>Jellyfin 10.11 or later</strong> for movies and episodes to play.</li>
+  <li><strong>It's new.</strong> Lumavu has far fewer App Store ratings than Infuse so far.</li>
+</ul>
+
+<h2 id="both">Using both</h2>
+<p>You don't have to choose. Infuse and Lumavu can both point at the same Jellyfin or Emby server. Many people will want Infuse for their library files and Lumavu for an M3U or Xtream source, or for Android.</p>
+
+<h2 id="setup">Adding your server to Lumavu</h2>
+<ol class="steps">
+  <li><span><strong>Install Lumavu</strong> on iPhone, iPhone Duo, iPad, Apple TV or Android (phones, tablets and Android TV). {TRY}.</span></li>
+  <li><span><strong>Add a playlist, then choose Jellyfin or Emby.</strong> Enter your server's address, username and password.</span></li>
+  <li><span><strong>Add an M3U link or Xtream login</strong> too, if you have one. {L(M3U, "How to open an M3U link")} and {L(XTREAM, "how to sign in with Xtream Codes")} cover the details.</span></li>
+</ol>
+
+<h2 id="choose">Which should you pick?</h2>
+<ul>
+  <li><strong>Plex, a NAS, cloud drives, or the widest file and Dolby Vision support:</strong> Infuse.</li>
+  <li><strong>Jellyfin or Emby live TV:</strong> Swiftfin, or Infuse if its live-TV support has since arrived. Check Firecore's release notes.</li>
+  <li><strong>A Jellyfin or Emby server and an M3U or Xtream source in one app, tvOS 18, Android, or iPhone Duo layouts:</strong> Lumavu.</li>
+  <li><strong>Not sure:</strong> install both. Both are free to download.</li>
+</ul>
+<p>For the other Jellyfin clients, see {L(JELLY, "Jellyfin players for Apple TV")}.</p>
+"""
+
+INFUSE_FAQ = [
+    ("What is a good alternative to Infuse?", "It depends why you're looking. For a Jellyfin or Emby server together with an M3U or Xtream source, on iPhone, iPhone Duo, iPad, Apple TV or Android, Lumavu is one. For Jellyfin only, Swiftfin is the official free client. Infuse remains the stronger choice for Plex, network shares, cloud drives and a long list of video formats."),
+    ("Is there a free alternative to Infuse?", "Lumavu and Infuse are both free to download. Lumavu's free app has no ads or account and holds one playlist on each device; Lumavu Pro adds more playlists and other features. Infuse's free app is described by Firecore as having what you need, with Pro adding more formats, AirPlay and Google Cast, Dolby Vision and Atmos, cloud drives and iCloud sync."),
+    ("Does Lumavu work with Jellyfin and Emby?", "Yes, for films and series, on iPhone, iPhone Duo, iPad, Apple TV and Android. Movies and episodes from Jellyfin 10.11 and later play. Live TV from those servers isn't there yet."),
+    ("Does Lumavu support Plex?", "No. Infuse does, and Firecore lists Plex, Emby and Jellyfin among its media servers."),
+    ("Can Lumavu play files from a NAS or cloud drive?", "No. Lumavu's sources are M3U (a link or a file), Xtream Codes, Jellyfin and Emby. Infuse connects to shares over SMB, NFS, FTP and WebDAV and to several cloud drives."),
+    ("Is Infuse good for M3U playlists?", "Firecore added basic support for M3U and M3U8 files in version 8.5.6 on 30 September 2026. A Firecore staff member said on its forum on 2 October that live streams weren't supported yet. Check the latest release notes at firecore.com/releases before relying on it for live TV."),
+    ("Does Lumavu work on iPhone Duo?", "Yes. It's made for iPhone Duo, with layouts for closed, open, book and tabletop, and Multiview that splits at the fold. Firecore's release notes show Infuse support for iPhone Duo added in version 8.5.9."),
+    ("Is Lumavu on Android?", "Yes, on Google Play for Android phones, tablets and Android TV. Firecore lists Infuse for Apple platforms only."),
+    ("Can I use Infuse and Lumavu on the same server?", "Yes. Both connect to your own Jellyfin or Emby server, so you can install both."),
+    ("Does Lumavu include anything to watch?", "No. It's a player for the server or playlist you already have."),
+]
+INFUSE_NOTE = f"Infuse is a trademark of Firecore, LLC. Jellyfin is a trademark of the Jellyfin project; Swiftfin is its official companion app. Emby, Plex and Trakt are trademarks of their owners. Lumavu is not affiliated with any of them. {PLAYER_ONLY} {TM_APPLE}"
+
+
 COMPARE_LINKS = [
     (PILLAR, "Best IPTV players"),
     (DUO, "iPhone Duo"),
@@ -567,6 +674,7 @@ COMPARE_LINKS = [
     (XTREAM, "Xtream on Apple TV"),
     (JELLY, "Jellyfin on Apple TV"),
     (JIPTV, "Jellyfin + IPTV"),
+    (INFUSE, "Infuse alternative"),
     ("lumavu-vs-tivimate.html", "vs TiviMate"),
     ("iptv-smarters-alternative.html", "Smarters alternative"),
 ]
@@ -653,6 +761,17 @@ COMPARE_PAGES = [
          "Jellyfin and IPTV in one app, on iPhone, iPhone Duo, iPad, Apple TV and Android",
          "Add a Jellyfin or Emby server and an M3U or Xtream source to Lumavu and switch between them. What's free, what's Pro, and what it doesn't do yet.",
          published="2026-12-02"),
+    page(INFUSE,
+         "Infuse Alternative for Jellyfin & Emby on Apple TV & iPhone Duo",
+         "An Infuse alternative",
+         "An Infuse alternative for Jellyfin and Emby on iPhone, iPhone Duo, iPad, Apple TV and Android",
+         [("stronger", "Where Infuse is stronger"), ("compare", "At a glance"), ("lumavu", "Where Lumavu fits"), ("gaps", "Where it falls short"),
+          ("both", "Using both"), ("setup", "Setting up"), ("choose", "Which to pick")],
+         INFUSE_HTML, INFUSE_FAQ, INFUSE_NOTE,
+         "Looking for an Infuse alternative for Jellyfin or Emby? Lumavu plays your server and an M3U or Xtream source on iPhone, iPhone Duo, iPad, Apple TV and Android. Where Infuse is stronger, and where Lumavu fits. Checked 14 Dec 2026.",
+         "An Infuse alternative for Jellyfin and Emby, on iPhone, iPhone Duo, iPad, Apple TV and Android",
+         "Infuse and Lumavu compared honestly: Plex, file shares and formats favour Infuse; M3U and Xtream, Android and iPhone Duo layouts favour Lumavu. Checked 14 Dec 2026.",
+         published="2026-12-14"),
     ("lumavu-vs-tivimate.html", "Lumavu vs TiviMate: iPhone, iPhone Duo, Apple TV & Android", "Compare", "Lumavu vs TiviMate",
      [("apple", "On Apple devices?"), ("purpose", "What they're for"), ("compare", "How they compare"), ("fit", "When Lumavu fits"),
       ("price", "Price"), ("faq", "Questions")],
